@@ -1,0 +1,11 @@
+# fastmcp 4.x needs mcp 2.x, but langchain-mcp-adapters still needs mcp 1.x.
+# Keep fastmcp below 4 until the adapters support mcp 2 (symptom: ImportError RequestContext).
+fastmcp>=3,<4
+langchain-mcp-adapters>=0.3.2
+mcp>=1.30,<2
+langgraph
+langchain-groq
+feedparser
+httpx
+python-dotenv
+tzdata
