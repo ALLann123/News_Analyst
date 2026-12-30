@@ -1,1 +1,1 @@
-"#News Analyst"
+# News Analyst
